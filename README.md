@@ -1,45 +1,63 @@
-# ✈️ Sistema de Reservas de Vuelos - ASP.NET MVC
- 
-Prototipo académico de un sistema de venta de pasajes aéreos, desarrollado con **ASP.NET 8.0 MVC** sin persistencia en base de datos. Todos los datos se manejan en memoria, simulando el funcionamiento real del sistema.
- 
-## 🧭 Funcionalidades principales
- 
-- Gestión de usuarios para administradores y clientes (premium y ocasionales).
-- Catálogo simulado de aviones y sus características.
-- Registro de aeropuertos, rutas y vuelos, con validaciones de alcance y frecuencia.
-- Emisión de pasajes con cálculo dinámico de precio, considerando:
-  - Costo del asiento (distancia, costos de aeropuerto y operativos).
-  - Tipo de cliente y equipaje.
-  - Tasas de salida y llegada.
-  - Margen de ganancia.
-- Interfaz web construida con ASP.NET 8.0 MVC y control de acceso por roles.
-- Simulación completa sin necesidad de SQL Server ni Entity Framework.
-## 🔐 Roles de usuario
- 
-**Administrador:**
-- Puede modificar los puntos de clientes premium.
-- Puede cambiar la elegibilidad de regalos para clientes ocasionales.
-- Tiene acceso a funcionalidades administrativas protegidas.
-**Cliente:**
-- Puede ver y comprar pasajes.
-- Puede acceder a su información personal y reservas.
-- Tiene comportamiento distinto según sea premium u ocasional.
-## ⚙️ Tecnologías utilizadas
- 
-- ASP.NET 8.0 MVC
-- C# .NET
-- CSS
-- JavaScript
-- Bootstrap 5
-- Lógica de negocio en memoria (sin SQL, sin Entity Framework)
-- Autenticación y autorización basada en roles
-## 🚀 Cómo ejecutar el proyecto
- 
-1. Cloná el repositorio:
+<h1 align="center">Aero</h1>
+
+<p align="center">
+  Aplicación web de venta de pasajes aéreos, con roles de cliente y administrador.
+</p>
+
+<p align="center">
+  <img src="capturas/captura-vuelos.png" width="700" alt="Panel de vuelos">
+</p>
+
+## Funcionalidades
+
+**Cliente**
+- Registro e inicio de sesión
+- Consulta y búsqueda de vuelos por aeropuerto
+- Compra de pasajes según fecha y tipo de equipaje
+- Historial de pasajes comprados y perfil personal
+
+**Administrador**
+- Visualización de todos los pasajes
+- Consulta y edición de clientes (puntos y elegibilidad)
+
+**Lógica de negocio**
+- Cálculo del precio según el vuelo, el tipo de cliente y el equipaje
+- Clientes premium y ocasionales
+
+## Capturas
+
+<p align="center">
+  <img src="capturas/captura-pasajes.png" width="700" alt="Pasajes del cliente"><br>
+  <sub>Pasajes del cliente</sub>
+</p>
+
+<p align="center">
+  <img src="capturas/captura-clientes.png" width="700" alt="Gestión de clientes"><br>
+  <sub>Gestión de clientes</sub>
+</p>
+
+## Tecnologías
+
+<kbd>C#</kbd> <kbd>ASP.NET 8 MVC</kbd> <kbd>Bootstrap</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd>
+
+## Ejecución local
+
+Requiere el SDK de .NET 8.
+
+```bash
+cd AplicacionWeb
+dotnet run
 ```
-   git clone https://github.com/ayelenferrer/p2-ort-2025.git
-```
-2. Abrí el proyecto en Visual Studio 2022 o superior.
-3. Ejecutá la aplicación (F5 o `dotnet run`).
-4. Los usuarios y datos de ejemplo se cargan automáticamente desde el código.
----
+
+Usuarios de prueba:
+
+| Rol | Email | Contraseña |
+| --- | --- | --- |
+| Cliente | `ana.garcia@mail.com` | `AnaSecurePass2023` |
+| Administrador | `cvargas@mail.com` | `cvargas123` |
+
+Los datos de ejemplo se cargan en memoria al iniciar, sin base de datos.
+
+## Sobre el proyecto
+
+Proyecto académico de la materia Programación 2, Universidad ORT Uruguay.
